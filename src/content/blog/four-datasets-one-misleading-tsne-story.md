@@ -2,7 +2,7 @@
 title: "Four Different Datasets, One Misleading t-SNE Story"
 slug: "four-datasets-one-misleading-tsne-story"
 date: "2026-08-18"
-status: "draft"
+status: "published"
 category: "Visual Analytics"
 tags:
   - "Dimensionality Reduction"
