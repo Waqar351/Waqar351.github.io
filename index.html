@@ -1,13 +1,18 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5DRBNHKV"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
     <meta charset="UTF-8" />
+    <script>
+      // Vite replaces %PROD% and the origin check excludes local production previews.
+      if ("%PROD%" === "true" && window.location.origin === "https://waqar351.github.io") {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+        const tag = document.createElement("script");
+        tag.async = true;
+        tag.src = "https://www.googletagmanager.com/gtm.js?id=GTM-5DRBNHKV";
+        document.head.appendChild(tag);
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Waqar Hassan | AI and Machine Learning Research Portfolio</title>
