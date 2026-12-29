@@ -2,7 +2,7 @@
 title: "Making Hidden Distances Visible with Delaunay Geometry"
 slug: "making-hidden-distances-visible-delaunay-geometry"
 date: "2026-08-18"
-status: "draft"
+status: "published"
 category: "Visual Analytics"
 tags:
   - "Dimensionality Reduction"
